@@ -91,8 +91,8 @@ The shell script does the integration into neo4j and the mapping and merging to 
 PharMeBINet aggregates 51 data sources with heterogeneous licenses, so no single license is applied to the dataset as a whole. 
 All content newly generated for PharMeBINet — the integrated graph structure, the entity mappings, and computationally derived relationships such as chemical-similarity (RESEMBLES), equivalence, and allelic edges — is released under the Creative Commons CC0 1.0 Universal (CC0 1.0) public domain dedication. 
 All content derived from an integrated source retains that source's original license. 
-To make these conditions transparent and machine-actionable, every node and edge carries two properties, resources and licenses, listing all contributing data sources and their respective licenses; nodes and edges that combine several sources list all of them. 
-Content integrated from Hetionet additionally lists the original Hetionet sources as resources in the form "Hetionet>Source" (e.g. "Hetionet>DisGeNET"), with the licenses given in the [Hetionet source license table](https://github.com/dhimmel/integrate/blob/d482033bcaa913a976faf4a6ee08497281c739c3/licenses/README.md). 
+To make these conditions transparent and machine-actionable, every node and edge carries two properties, `resource` and `licenses`, listing all contributing data sources and their respective licenses; nodes and edges that combine several sources list all of them. 
+Content integrated from Hetionet additionally lists the original Hetionet sources in its `resource` property in the form "Hetionet>Source" (e.g. "Hetionet>DisGeNET"), with the licenses given in the [Hetionet source license table](https://github.com/dhimmel/integrate/blob/d482033bcaa913a976faf4a6ee08497281c739c3/licenses/README.md). 
 Users can therefore filter PharMeBINet to the subset compatible with their intended use — in particular, users intending commercial or other non-academic use should exclude nodes and edges whose licenses include non-commercial (e.g. CC BY-NC) or academic-use-only terms. 
 The license of each integrated source is listed in the accompanying data descriptor.
 
